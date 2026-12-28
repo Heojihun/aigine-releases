@@ -6,6 +6,7 @@ Aigine is a 2D game engine whose games are text files (TOML), without any code t
 
 | 버전 / Version | 파일 / File |
 |---|---|
+| 0.4.3 | [aigine-0.4.3-windows-x64.zip](https://github.com/Heojihun/aigine-releases/raw/main/aigine-0.4.3-windows-x64.zip) |
 | 0.4.2 | [aigine-0.4.2-windows-x64.zip](https://github.com/Heojihun/aigine-releases/raw/main/aigine-0.4.2-windows-x64.zip) |
 
 압축을 풀고 안에 있는 `README.md`를 읽어 보세요. 다른 프로그램은 설치하지 않아도 됩니다. 프로그램에 서명이 없어 Windows가 "알 수 없는 게시자" 경고를 띄울 수 있습니다.
