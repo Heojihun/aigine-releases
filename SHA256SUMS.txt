@@ -1,2 +1,3 @@
 015e2df0f6b3f4d03fb9d114d6a78d6ae4fbe3cb7c05c3db12c6acbb4abab8ae *aigine-0.4.2-windows-x64.zip
 f9cf4488a9c46327d40c8b3820ae2db983eff9f89dc9f5ba4d90d51bace17840 *aigine-0.4.3-windows-x64.zip
+26dda23e2861dc475f27fda402c5331c9e9658524ef3b3bc2a7bf465226bf733 *aigine-0.8.1-windows-x64.zip

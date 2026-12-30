@@ -994,6 +994,12 @@ zmij 1.0.23
 zopfli 0.8.4
   Apache-2.0
   https://crates.io/crates/zopfli/0.8.4
+zune-core 0.5.6
+  MIT OR Apache-2.0 OR Zlib
+  https://crates.io/crates/zune-core/0.5.6
+zune-jpeg 0.5.19
+  MIT OR Apache-2.0 OR Zlib
+  https://crates.io/crates/zune-jpeg/0.5.19
 
 ========================================================================
 ab_glyph 0.2.33, ab_glyph_rasterizer 0.1.10, alsa 0.11.0, android-activity 0.6.2, fdeflate 0.3.7, half 2.7.1, image 0.25.10, miniz_oxide 0.8.9, miniz_oxide 0.9.1, naga 31.0.1, naga-types 31.0.1, owned_ttf_parser 0.25.3, pin-project 1.2.0, pin-project-internal 1.2.0, pin-project-lite 0.2.19, portable-atomic 1.15.0, portable-atomic-util 0.2.8, range-alloc 0.1.5, raw-window-handle 0.6.2, rodio 0.23.0, simdutf8 0.1.5, wgpu 31.0.1, wgpu-core 31.0.1, wgpu-core-deps-apple 31.0.1, wgpu-core-deps-emscripten 31.0.1, wgpu-core-deps-linux-android-bsd 31.0.1, wgpu-core-deps-wasm 31.0.1, wgpu-core-deps-windows 31.0.1, wgpu-hal 31.0.1, wgpu-naga-bridge 31.0.1, wgpu-sync 31.0.1, wgpu-types 31.0.1
@@ -2054,7 +2060,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ========================================================================
-as-raw-xcb-connection 1.0.1, codespan-reporting 0.13.1, cpal 0.18.2, encoding_rs 0.8.44, multiversion_no_op 1.0.0, raw-window-metal 1.1.0, static_assertions 1.1.0, steamworks 0.13.1, sys-locale 0.3.2, x11rb 0.13.2, x11rb-protocol 0.13.2, zeroize 1.9.2, zeroize_derive 1.5.0
+as-raw-xcb-connection 1.0.1, codespan-reporting 0.13.1, cpal 0.18.2, encoding_rs 0.8.44, multiversion_no_op 1.0.0, raw-window-metal 1.1.0, static_assertions 1.1.0, steamworks 0.13.1, sys-locale 0.3.2, x11rb 0.13.2, x11rb-protocol 0.13.2, zeroize 1.9.2, zeroize_derive 1.5.0, zune-core 0.5.6, zune-jpeg 0.5.19
 ========================================================================
 
 Apache License
@@ -10307,3 +10313,53 @@ Apache License
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+========================================================================
+zune-core 0.5.6, zune-jpeg 0.5.19
+========================================================================
+
+MIT License
+
+Copyright (c) zune-image developers
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+zune-core 0.5.6, zune-jpeg 0.5.19
+========================================================================
+
+zlib License
+
+(C) zune-image developers
+
+This software is provided 'as-is', without any express or implied
+warranty. In no event will the authors be held liable for any damages
+arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+freely, subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not
+   claim that you wrote the original software. If you use this software
+   in a product, an acknowledgment in the product documentation would be
+   appreciated but is not required.
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+3. This notice may not be removed or altered from any source distribution.

@@ -1,11 +1,12 @@
 # Aigine for Windows
 
-Aigine은 코드를 컴파일하지 않고 텍스트 파일(TOML)로 게임을 만드는 2D 게임 엔진입니다. 이 저장소에는 바로 쓸 수 있는 Windows 64비트용 배포본만 있습니다.
+Aigine은 코드를 컴파일하지 않고 텍스트 파일(TOML)로 게임을 만드는 2D·3D 게임 엔진입니다. 이 저장소에는 바로 쓸 수 있는 Windows 64비트용 배포본만 있습니다.
 
-Aigine is a 2D game engine whose games are text files (TOML), without any code to compile. This repository holds only the ready-to-use build for 64-bit Windows.
+Aigine is a 2D and 3D game engine whose games are text files (TOML), without any code to compile. This repository holds only the ready-to-use build for 64-bit Windows.
 
 | 버전 / Version | 파일 / File |
 |---|---|
+| **0.8.1** | [aigine-0.8.1-windows-x64.zip](https://github.com/Heojihun/aigine-releases/raw/main/aigine-0.8.1-windows-x64.zip) |
 | 0.4.3 | [aigine-0.4.3-windows-x64.zip](https://github.com/Heojihun/aigine-releases/raw/main/aigine-0.4.3-windows-x64.zip) |
 | 0.4.2 | [aigine-0.4.2-windows-x64.zip](https://github.com/Heojihun/aigine-releases/raw/main/aigine-0.4.2-windows-x64.zip) |
 
