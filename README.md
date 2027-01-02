@@ -6,7 +6,8 @@ Aigine is a 2D and 3D game engine whose games are text files (TOML), without any
 
 | 버전 / Version | 파일 / File |
 |---|---|
-| **0.8.132** | [aigine-0.8.132-windows-x64.zip](https://github.com/Heojihun/aigine-releases/raw/main/aigine-0.8.132-windows-x64.zip) |
+| **0.8.151** | [aigine-0.8.151-windows-x64.zip](https://github.com/Heojihun/aigine-releases/raw/main/aigine-0.8.151-windows-x64.zip) |
+| 0.8.132 | [aigine-0.8.132-windows-x64.zip](https://github.com/Heojihun/aigine-releases/raw/main/aigine-0.8.132-windows-x64.zip) |
 | 0.8.82 | [aigine-0.8.82-windows-x64.zip](https://github.com/Heojihun/aigine-releases/raw/main/aigine-0.8.82-windows-x64.zip) |
 | 0.8.81 | [aigine-0.8.81-windows-x64.zip](https://github.com/Heojihun/aigine-releases/raw/main/aigine-0.8.81-windows-x64.zip) |
 | 0.8.80 | [aigine-0.8.80-windows-x64.zip](https://github.com/Heojihun/aigine-releases/raw/main/aigine-0.8.80-windows-x64.zip) |
